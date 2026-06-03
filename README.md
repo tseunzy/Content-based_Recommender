@@ -401,7 +401,7 @@ pip install pandas numpy scikit-learn tensorflow
 
 ```text
 .
-├── contentgpt_clean.ipynb
+├── contentbased_clean.ipynb
 ├── README.md
 └── data/
     ├── movies.csv
